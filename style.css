@@ -16,6 +16,33 @@ body{
     height:89vh;
 }
 
+body.light {
+  background: greenyellow;
+}
+
+
+.theme-toggle {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 50%;
+  background: violet;
+  cursor: pointer;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+body.light .theme-toggle {
+  background:greenyellow;
+  color: #111;
+}
+
 .container{
 
     width:350px;

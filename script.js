@@ -133,3 +133,15 @@ input.addEventListener("keydown",function(e){
     }
 
 });
+
+
+themeToggle.addEventListener("click", function() {
+  document.body.classList.toggle("light");
+  if (document.body.classList.contains("light")) {
+    themeToggle.textContent = "☀";
+  } else {
+    themeToggle.textContent = "☾";
+  }
+});
+
+render();
